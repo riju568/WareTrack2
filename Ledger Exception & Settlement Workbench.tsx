@@ -436,11 +436,6 @@ const INITIAL_RECORDS: ReconciliationRecord[] = [
 const STORAGE_KEY = "recon_portal_state_v1";
 const CHANNEL_NAME = "recon_portal_sync_v1";
 
-/**
- * ============================================================================
- * 5. MAIN PORTAL COMPONENT
- * ============================================================================
- */
 
 export default function ReconciliationPortal() {
   const [role, setRole] = useState<UserRole>("treasury_lead");
